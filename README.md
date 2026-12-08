@@ -150,7 +150,7 @@ Friends-Word2Vec/
 └── README.md
 ```
 
-*The dataset and generated model files can be kept locally rather than committed to GitHub.*
+
 
 ## 🚀 How to Run the Project
 
