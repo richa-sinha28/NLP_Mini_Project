@@ -48,7 +48,7 @@ The dataset contains dialogues from the Friends TV series.
 
 The `quote` column is primarily used for training the Word2Vec models, while `author` is used for character-based analysis.
 
-*Note: The dataset is not included in this repository. Download it separately and place `friends_quotes.csv` in the project directory.*
+
 
 ## 🛠️ Technologies Used
 
