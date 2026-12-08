@@ -203,14 +203,3 @@ Through this project, I aim to gain practical experience in:
 - Experiment with sentence embeddings.
 - Extend the project towards conversational NLP applications.
 
-## 👩‍💻 Author
-
-**Richa Sinha**
-
-Learning and exploring Natural Language Processing, Deep Learning, and Machine Learning through practical projects.
-
----
-
-⭐ If you find this project interesting, feel free to explore the repository and share your feedback!
-
-**Keywords:** NLP | Word2Vec | CBOW | Skip-gram | Word Embeddings | Gensim | Cosine Similarity | PCA | Python | Friends TV Series
